@@ -37,7 +37,7 @@ h1 { margin: 0 0 1rem; font-size: clamp(2rem, 7vw, 2.75rem); line-height: 1.12; 
 h2 { margin: 2.75rem 0 0.75rem; font-size: 1.5rem; line-height: 1.25; }
 h3 { margin: 1.5rem 0 0.25rem; font-size: 1.0625rem; }
 p { margin: 0 0 1rem; }
-ul { margin: 0 0 1rem; padding-left: 1.25rem; }
+ul, ol { margin: 0 0 1rem; padding-left: 1.25rem; }
 li { margin-bottom: 0.625rem; }
 li::marker { color: #8fe3d4; }
 

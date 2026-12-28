@@ -51,6 +51,19 @@ header img { border-radius: 10px; }
 
 .lead { color: #c7d6d4; font-size: 1.1875rem; }
 
+.store { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem 1rem; margin-top: 1.5rem; color: #c7d6d4; }
+.button {
+  display: inline-flex;
+  align-items: center;
+  min-height: 48px;
+  padding: 0.5rem 1.125rem;
+  border-radius: 12px;
+  background: #8fe3d4;
+  color: #08231f;
+  font-weight: 600;
+  text-decoration: none;
+}
+
 .cards { margin: 2rem 0 0; padding: 0; list-style: none; }
 .cards li {
   margin-bottom: 0.75rem;
